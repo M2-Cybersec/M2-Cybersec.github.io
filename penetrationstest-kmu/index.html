@@ -5,17 +5,17 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; form-action 'self'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Penetrationstest für KMU: wann er sich lohnt, Black-, Grey- und White-Box-Tests, Ablauf, was die Kosten treibt und wie die NRW-Förderung bis zu 50 % übernimmt.">
+    <meta name="description" content="Penetrationstest für KMU ab 3.500 €: wann er sich lohnt, Black-, Grey- und White-Box-Tests, Ablauf und wie die NRW-Förderung bis zu 50 % übernimmt.">
     <meta name="keywords" content="Penetrationstest KMU, Pentest KMU, Penetrationstest Kosten, Pentest Mittelstand, Black Box Grey Box White Box, Webanwendung Pentest">
     <meta name="robots" content="index, follow">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Penetrationstest für KMU | M2 Cybersec">
-    <meta property="og:description" content="Wann sich ein Pentest für KMU lohnt, wie er abläuft und was die Kosten bestimmt.">
+    <meta property="og:description" content="Wann sich ein Pentest für KMU lohnt, wie er abläuft und was er kostet: ab 3.500 €, je nach Umfang.">
     <meta property="og:url" content="https://m2cybersec.de/penetrationstest-kmu/">
     <meta property="og:image" content="https://m2cybersec.de/assets/logo.png">
 
-    <title>Penetrationstest für KMU: Ablauf, Testarten, Kosten | M2 Cybersec</title>
+    <title>Penetrationstest für KMU: Ablauf &amp; Kosten | M2 Cybersec</title>
     <link rel="canonical" href="https://m2cybersec.de/penetrationstest-kmu/">
     <link rel="icon" type="image/x-icon" href="/assets/logo.png">
 
@@ -29,8 +29,20 @@
                 "name": "Penetrationstest für KMU",
                 "serviceType": "Penetrationstest",
                 "url": "https://m2cybersec.de/penetrationstest-kmu/",
-                "description": "Manuell getriebener Penetrationstest eines definierten Ziels (Webanwendung, API, externe Infrastruktur oder internes Netz) mit vorher festgelegter Testtiefe, CVSS-bewertetem Report und Re-Test. Aufwand nach Ziel und Testtiefe.",
+                "description": "Manuell getriebener Penetrationstest eines definierten Ziels (Webanwendung, API, externe Infrastruktur oder internes Netz) mit vorher festgelegter Testtiefe, CVSS-bewertetem Report und Re-Test. Ab 3.500 € netto, Preis je nach Umfang.",
                 "provider": { "@id": "https://m2cybersec.de/#organization" },
+                "offers": {
+                    "@type": "Offer",
+                    "url": "https://m2cybersec.de/penetrationstest-kmu/",
+                    "priceCurrency": "EUR",
+                    "availability": "https://schema.org/InStock",
+                    "priceSpecification": {
+                        "@type": "PriceSpecification",
+                        "minPrice": "3500",
+                        "priceCurrency": "EUR",
+                        "valueAddedTaxIncluded": false
+                    }
+                },
                 "areaServed": { "@type": "Country", "name": "Deutschland" },
                 "audience": { "@type": "BusinessAudience", "name": "Kleine und mittlere Unternehmen" }
             },
@@ -314,7 +326,8 @@
             <span class="eyebrow">Definition</span>
             <h2 id="was">Was ist ein Penetrationstest?</h2>
             <p class="lead">Ein Penetrationstest ist ein beauftragter, kontrollierter Angriff auf ein festgelegtes Ziel, zum Beispiel eine Webanwendung, eine API oder ein Netzwerk. Anders als ein automatischer Scan wird er von Menschen durchgeführt: Sie prüfen Anmeldung, Rechte und Geschäftslogik und verketten einzelne Schwächen so, wie es ein echter Angreifer tun würde.</p>
-            <p class="lead">Das Ergebnis ist ein Tiefenbefund zu genau diesem System. Er enthält auch die Fehler, die kein Scanner findet, etwa wenn ein normaler Nutzer durch Ändern einer Nummer in der Adresszeile die Rechnungen eines anderen Kunden sieht. Jedes Finding wird nach CVSS bewertet, nachvollziehbar beschrieben und mit einer konkreten Empfehlung zur Behebung versehen.</p>
+            <p class="lead">Das Ergebnis ist ein Tiefenbefund zu genau diesem System. Er enthält auch die Fehler, die kein Scanner findet, etwa wenn ein normaler Nutzer durch Ändern einer Nummer in der Adresszeile die Rechnungen eines anderen Kunden sieht. Jedes Finding wird nach <a href="https://www.first.org/cvss/" target="_blank" rel="noopener">CVSS</a> bewertet, nachvollziehbar beschrieben und mit einer konkreten Empfehlung zur Behebung versehen.</p>
+            <p class="lead">Wie ein Pentest methodisch aufgebaut ist, beschreibt das BSI im <a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Sicherheitsberatung/Pentest_Webcheck/Leitfaden_Penetrationstest.pdf?__blob=publicationFile&amp;v=1" target="_blank" rel="noopener">Praxis-Leitfaden für IS-Penetrationstests</a> und im <a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/Studien/Penetrationstest/penetrationstest.pdf?__blob=publicationFile&amp;v=1" target="_blank" rel="noopener">Durchführungskonzept für Penetrationstests</a>. Für Webanwendungen ist der <a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener">OWASP Web Security Testing Guide</a> der gängige Prüfkatalog, die <a href="https://owasp.org/Top10/" target="_blank" rel="noopener">OWASP Top 10</a> fassen die häufigsten Schwachstellenklassen zusammen.</p>
         </section>
 
         <section class="block" aria-labelledby="wann">
@@ -366,7 +379,7 @@
                         <tr>
                             <th scope="row">Bei uns</th>
                             <td><a href="/starter-paket/">ab 149 €/Monat</a></td>
-                            <td>nach Ziel und Testtiefe</td>
+                            <td>ab 3.500 €, je nach Umfang</td>
                             <td><a href="/red-team-plus/">auf Anfrage</a></td>
                         </tr>
                     </tbody>
@@ -411,15 +424,15 @@
         <section class="block" aria-labelledby="kosten">
             <span class="eyebrow">Kosten</span>
             <h2 id="kosten">Was kostet ein Penetrationstest?</h2>
-            <p class="lead">Der Preis eines Pentests hängt fast vollständig von der Zahl der Testtage ab, und die ergeben sich aus dem Ziel. Einen seriösen Pauschalpreis ohne Scoping gibt es deshalb nicht. Diese Faktoren bestimmen den Aufwand:</p>
+            <p class="lead">Ein Pentest kostet bei uns <strong>ab 3.500 € netto</strong> zzgl. USt. Wo der Preis genau liegt, hängt vom Umfang ab, also von der Zahl der Testtage, die sich aus dem Ziel ergeben. Den verbindlichen Preis nennen wir nach dem Scoping als festes Angebot. Diese Faktoren bestimmen den Aufwand:</p>
             <ul class="fact-list">
                 <li><strong>Größe des Ziels:</strong> Eine Anwendung mit zehn Masken ist schneller geprüft als ein Portal mit Rechteverwaltung, Zahlungsfunktion und Dateiupload.</li>
                 <li><strong>Zahl der Rollen:</strong> Jede Nutzerrolle, zum Beispiel Kunde, Mitarbeiter und Admin, muss auch gegeneinander getestet werden.</li>
                 <li><strong>Testart und Testtiefe:</strong> White Box findet mehr pro Tag, Black Box braucht mehr Zeit für die Erkundung.</li>
                 <li><strong>Re-Tests und Nachweise:</strong> Ob ein Re-Test und ein Bericht für Kunden oder Auditoren gebraucht werden.</li>
             </ul>
-            <p>Den Einstieg machen wir bewusst günstig: Der <a href="/quick-scan/">Quick-Scan</a> ist kostenlos, der regelmäßige Security-Check kostet mit <a href="/starter-paket/">Startup Shield</a> 149 € im Monat. Den Pentest kalkulieren wir danach für genau das System, bei dem es sich lohnt.</p>
-            <p><strong>Förderung in NRW:</strong> Penetrationstests zählen im Landesprogramm MID-Digitale Sicherheit zur förderfähigen Analyse der IT-Sicherheit. KMU mit Sitz in Nordrhein-Westfalen können sich bis zu 50 % bezuschussen lassen, ab 8.000 € Projektvolumen und vergeben per Losverfahren. Details stehen auf der Seite zur <a href="/nrw-foerderung/">NRW-Förderung</a>.</p>
+            <p>Den Einstieg machen wir bewusst günstig: Der <a href="/quick-scan/">Quick-Scan</a> ist kostenlos, der regelmäßige Security-Check kostet mit <a href="/starter-paket/">Startup Shield</a> 149 € im Monat. Den Pentest kalkulieren wir danach für genau das System, bei dem es sich lohnt. Worauf Sie beim Vergleich von Angeboten achten sollten, fasst die <a href="https://www.teletrust.de/fileadmin/user_upload/TeleTrusT-Handreichung_Penetrationstests.pdf" target="_blank" rel="noopener">TeleTrusT-Handreichung zu Penetrationstests</a> zusammen.</p>
+            <p><strong>Förderung in NRW:</strong> Penetrationstests zählen im Landesprogramm <a href="https://www.nrwbank.de/de/foerderung/foerderprodukte/60351/produktdetail.html" target="_blank" rel="noopener">MID-Digitale Sicherheit</a> zur förderfähigen Analyse der IT-Sicherheit. KMU mit Sitz in Nordrhein-Westfalen können sich bis zu 50 % bezuschussen lassen, ab 8.000 € Projektvolumen und vergeben per Losverfahren. Details stehen auf der Seite zur <a href="/nrw-foerderung/">NRW-Förderung</a>.</p>
         </section>
 
         <section class="block" aria-labelledby="faq">
@@ -429,7 +442,7 @@
                 <li><strong>Stört der Test den laufenden Betrieb?</strong><br>In der Regel nicht. Wir stimmen Testzeitraum und Ausschlüsse vorher ab, testen Produktivsysteme schonend und prüfen besonders riskante Funktionen auf Wunsch in einer Testumgebung.</li>
                 <li><strong>Wie lange dauert ein Pentest?</strong><br>Das hängt vom Ziel ab: Eine überschaubare Webanwendung ist in wenigen Testtagen geprüft, ein Portal mit vielen Rollen braucht länger. Einen verbindlichen Zeitplan mit Testzeitraum und Berichtstermin nennen wir Ihnen zusammen mit dem Angebot.</li>
                 <li><strong>Reicht nicht ein automatischer Schwachstellenscan?</strong><br>Ein Scan findet bekannte Lücken und veraltete Software. Er erkennt aber nicht, ob ein Nutzer fremde Daten sehen kann oder ob sich zwei harmlose Fehler zu einem Einbruch verketten lassen. Genau dafür gibt es den manuellen Test.</li>
-                <li><strong>Wer führt den Test durch?</strong><br>Das Team hinter M2 Cybersec stellen wir auf der Seite <a href="/das-team/">Das Team</a> vor. Wir sind Teilnehmer der Allianz für Cyber-Sicherheit des BSI.</li>
+                <li><strong>Wer führt den Test durch?</strong><br>Ausschließlich qualifizierte Pentester mit viel Praxiserfahrung. Das Team hinter M2 Cybersec stellen wir auf der Seite <a href="/das-team/">Das Team</a> vor. Wir sind Teilnehmer der <a href="https://www.allianz-fuer-cybersicherheit.de" target="_blank" rel="noopener">Allianz für Cyber-Sicherheit</a> des BSI.</li>
             </ul>
         </section>
 
