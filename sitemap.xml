@@ -113,6 +113,20 @@
         <lastmod>2026-09-13</lastmod>
     </url>
 
+    <!-- Karriere -->
+    <url>
+        <loc>https://m2cybersec.de/karriere/</loc>
+        <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+        <loc>https://m2cybersec.de/karriere/praktikum-pentesting/</loc>
+        <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+        <loc>https://m2cybersec.de/karriere/praktikum-social-media-content-creation/</loc>
+        <lastmod>2026-12-02</lastmod>
+    </url>
+
     <!-- Rechtliches -->
     <url>
         <loc>https://m2cybersec.de/rechtliches/impressum.html</loc>
@@ -120,7 +134,7 @@
     </url>
     <url>
         <loc>https://m2cybersec.de/rechtliches/datenschutz.html</loc>
-        <lastmod>2026-09-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
     </url>
 
 </urlset>

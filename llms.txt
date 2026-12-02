@@ -57,6 +57,12 @@ M2 Cybersec sitzt in Köln und arbeitet deutschlandweit überwiegend remote; per
 - [Cybersecurity Düsseldorf](https://m2cybersec.de/cybersecurity/duesseldorf/): NRW.BANK und LKA NRW als lokale Anlaufstellen.
 - [Cybersecurity NRW](https://m2cybersec.de/cybersecurity/nordrhein-westfalen/): Landesangebote für Unternehmen in Nordrhein-Westfalen.
 
+## Karriere
+
+- [Karriere & Praktikum](https://m2cybersec.de/karriere/): Offene Praktikumsstellen der M2 Cybersec UG aus Köln. Alle Praktika remote, ab sofort, als Pflichtpraktikum oder freiwilliges Praktikum bis 3 Monate, derzeit unvergütet. Bewerbung jederzeit per E-Mail an info@m2cybersec.de.
+- [Praktikum Pentesting (m/w/d)](https://m2cybersec.de/karriere/praktikum-pentesting/): Laborübungen, Findings nach CVSS dokumentieren, je nach Praktikumslänge unter Anleitung Mitarbeit an echten Pentests für Kunden (im Rahmen der schriftlichen Freigabe des Kunden).
+- [Praktikum Social Media & Content Creation (m/w/d)](https://m2cybersec.de/karriere/praktikum-social-media-content-creation/): LinkedIn-Auftritt mitbetreuen, Redaktionsplan, Blogartikel, Grafiken und kurze Videos rund um IT-Sicherheit für KMU.
+
 ## Rechtliches
 
 - [Impressum](https://m2cybersec.de/rechtliches/impressum.html)
