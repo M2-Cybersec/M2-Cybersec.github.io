@@ -5,17 +5,17 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; form-action 'self'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Penetrationstest für KMU ab 3.500 €: wann er sich lohnt, Black-, Grey- und White-Box-Tests, Ablauf und wie die NRW-Förderung bis zu 50 % übernimmt.">
+    <meta name="description" content="Was ein Pentest für KMU kostet (ab 3.500 € netto), wann er sich lohnt, wie er abläuft und wann der automatisierte Pentest günstiger ist. In NRW förderfähig.">
     <meta name="keywords" content="Penetrationstest KMU, Pentest KMU, Penetrationstest Kosten, Pentest Mittelstand, Black Box Grey Box White Box, Webanwendung Pentest">
     <meta name="robots" content="index, follow">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Penetrationstest für KMU | M2 Cybersec">
+    <meta property="og:title" content="Pentest für KMU: Kosten ab 3.500 € &amp; Ablauf | M2 Cybersec">
     <meta property="og:description" content="Wann sich ein Pentest für KMU lohnt, wie er abläuft und was er kostet: ab 3.500 €, je nach Umfang.">
     <meta property="og:url" content="https://m2cybersec.de/penetrationstest-kmu/">
     <meta property="og:image" content="https://m2cybersec.de/assets/logo.png">
 
-    <title>Penetrationstest für KMU: Ablauf &amp; Kosten | M2 Cybersec</title>
+    <title>Pentest für KMU: Kosten ab 3.500 € &amp; Ablauf | M2 Cybersec</title>
     <link rel="canonical" href="https://m2cybersec.de/penetrationstest-kmu/">
     <link rel="icon" type="image/x-icon" href="/assets/logo.png">
 
@@ -23,6 +23,18 @@
     {
         "@context": "https://schema.org",
         "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://m2cybersec.de/penetrationstest-kmu/#webpage",
+                "url": "https://m2cybersec.de/penetrationstest-kmu/",
+                "name": "Pentest für KMU: Kosten, Ablauf und typische Fälle",
+                "inLanguage": "de",
+                "datePublished": "2026-09-13",
+                "dateModified": "2026-12-08",
+                "isPartOf": { "@id": "https://m2cybersec.de/#website" },
+                "about": { "@id": "https://m2cybersec.de/penetrationstest-kmu/#service" },
+                "publisher": { "@id": "https://m2cybersec.de/#organization", "name": "M2 Cybersec UG (haftungsbeschränkt)" }
+            },
             {
                 "@type": "Service",
                 "@id": "https://m2cybersec.de/penetrationstest-kmu/#service",
@@ -44,7 +56,8 @@
                     }
                 },
                 "areaServed": { "@type": "Country", "name": "Deutschland" },
-                "audience": { "@type": "BusinessAudience", "name": "Kleine und mittlere Unternehmen" }
+                "audience": { "@type": "BusinessAudience", "name": "Kleine und mittlere Unternehmen" },
+                "isRelatedTo": { "@id": "https://m2cybersec.de/automatisierter-pentest/#service" }
             },
             {
                 "@type": "BreadcrumbList",
@@ -225,6 +238,19 @@
 
         .fact-list li:last-child { border-bottom: none; }
 
+        .content h3.sub {
+            font-size: 1.3rem;
+            line-height: 1.3;
+            margin: 2.5rem 0 0.6rem;
+        }
+
+        .updated {
+            display: block;
+            margin-top: 1.8rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
         .cta-box {
             background: rgba(255, 255, 255, 0.02);
             border: 1px solid rgba(0, 252, 246, 0.45);
@@ -317,6 +343,7 @@
                 <a href="/#contact" class="btn btn-primary">Pentest anfragen</a>
                 <a href="/quick-scan/" class="btn btn-secondary">Erst kostenlos scannen</a>
             </div>
+            <span class="updated">Aktualisiert am <time datetime="2026-12-08">8. Dezember 2026</time></span>
         </div>
     </header>
 
@@ -426,13 +453,28 @@
         <section class="block" aria-labelledby="kosten">
             <span class="eyebrow">Kosten</span>
             <h2 id="kosten">Was kostet ein Penetrationstest?</h2>
-            <p class="lead">Ein Pentest kostet bei uns <strong>ab 3.500 € netto</strong> zzgl. USt. Wo der Preis genau liegt, hängt vom Umfang ab, also von der Zahl der Testtage, die sich aus dem Ziel ergeben. Den verbindlichen Preis nennen wir nach dem Scoping als festes Angebot. Diese Faktoren bestimmen den Aufwand:</p>
+            <p class="lead">Ein Pentest für KMU kostet bei uns <strong>ab 3.500 € netto</strong> zzgl. USt. Wo der Preis genau liegt, hängt vom Umfang ab, also von der Zahl der Testtage, die sich aus dem Ziel ergeben. Den verbindlichen Preis nennen wir nach dem Scoping als festes Angebot. Diese Faktoren bestimmen den Aufwand:</p>
             <ul class="fact-list">
                 <li><strong>Größe des Ziels:</strong> Eine Anwendung mit zehn Masken ist schneller geprüft als ein Portal mit Rechteverwaltung, Zahlungsfunktion und Dateiupload.</li>
                 <li><strong>Zahl der Rollen:</strong> Jede Nutzerrolle, zum Beispiel Kunde, Mitarbeiter und Admin, muss auch gegeneinander getestet werden.</li>
                 <li><strong>Testart und Testtiefe:</strong> White Box findet mehr pro Tag, Black Box braucht mehr Zeit für die Erkundung.</li>
                 <li><strong>Re-Tests und Nachweise:</strong> Ob ein Re-Test und ein Bericht für Kunden oder Auditoren gebraucht werden.</li>
             </ul>
+            <h3 class="sub">Was im Angebot enthalten ist</h3>
+            <p>Das Angebot gilt für den Umfang, den wir im Scoping festgelegt haben. Darin stecken der Test selbst, die sofortige Meldung kritischer Funde, der Bericht mit Management-Zusammenfassung und CVSS-Bewertung sowie die Besprechung der Ergebnisse mit Ihrem Team oder Dienstleister. Ob und wie viele Re-Tests dazugehören, steht ausdrücklich im Angebot, damit Sie verschiedene Angebote fair vergleichen können.</p>
+
+            <h3 class="sub">Typische Fälle aus dem KMU-Alltag</h3>
+            <p>Welcher Test sinnvoll ist und was er kostet, hängt vor allem davon ab, was geprüft werden soll:</p>
+            <ul class="fact-list">
+                <li><strong>Firmenwebsite ohne Login:</strong> Hier lohnt sich ein Pentest selten. Veraltete Software, offene Dienste und Fehlkonfigurationen findet der regelmäßige Security-Check günstiger.</li>
+                <li><strong>Kundenportal, Onlineshop oder eigene Webanwendung:</strong> Hier ist unser <a href="/automatisierter-pentest/">automatisierter Pentest Valkyre</a> die erste Wahl. Er ist schneller und günstiger als ein rein manueller Test, und ein Pentester prüft jedes Ergebnis. Den manuellen Test empfehlen wir, wenn die Geschäftslogik besonders komplex ist.</li>
+                <li><strong>API, externe Infrastruktur oder internes Netz:</strong> Diese Ziele testen wir manuell. Der Aufwand richtet sich nach der Zahl der Systeme und danach, wie weit der Test gehen soll.</li>
+                <li><strong>Ein Kunde oder Versicherer verlangt einen Nachweis:</strong> Dann bestimmt die Anforderung den Umfang. Wir klären im Scoping, welche Systeme der Nachweis abdecken muss, und planen den Re-Test gleich mit ein, damit der Bericht die Behebung belegt.</li>
+            </ul>
+
+            <h3 class="sub">Günstiger bei Webanwendungen: der automatisierte Pentest</h3>
+            <p>Bei einem klassischen Pentest bezahlen Sie vor allem Testtage. Bei <a href="/automatisierter-pentest/">Valkyre</a> übernimmt ein KI-Agent die zeitintensive Testarbeit, ein Pentester der M2 Cybersec prüft jedes Ergebnis. Ein Testlauf dauert Stunden statt mehrerer Testtage, und der Pentest kostet weniger als ein rein manueller. Valkyre befindet sich im Early Access, den Preis nennen wir nach dem Scoping.</p>
+
             <p>Den Einstieg machen wir bewusst günstig: Der <a href="/quick-scan/">Quick-Scan</a> ist kostenlos, der regelmäßige Security-Check kostet mit <a href="/starter-paket/">Startup Shield</a> 149 € im Monat. Den Pentest kalkulieren wir danach für genau das System, bei dem es sich lohnt. Worauf Sie beim Vergleich von Angeboten achten sollten, fasst die <a href="https://www.teletrust.de/fileadmin/user_upload/TeleTrusT-Handreichung_Penetrationstests.pdf" target="_blank" rel="noopener">TeleTrusT-Handreichung zu Penetrationstests</a> zusammen.</p>
             <p><strong>Förderung in NRW:</strong> Penetrationstests zählen im Landesprogramm <a href="https://www.nrwbank.de/de/foerderung/foerderprodukte/60351/produktdetail.html" target="_blank" rel="noopener">MID-Digitale Sicherheit</a> zur förderfähigen Analyse der IT-Sicherheit. KMU mit Sitz in Nordrhein-Westfalen können sich bis zu 50 % bezuschussen lassen, ab 8.000 € Projektvolumen und vergeben per Losverfahren. Details stehen auf der Seite zur <a href="/nrw-foerderung/">NRW-Förderung</a>.</p>
         </section>
@@ -442,8 +484,10 @@
             <h2 id="faq">Häufige Fragen zum Pentest</h2>
             <ul class="fact-list">
                 <li><strong>Stört der Test den laufenden Betrieb?</strong><br>In der Regel nicht. Wir stimmen Testzeitraum und Ausschlüsse vorher ab, testen Produktivsysteme schonend und prüfen besonders riskante Funktionen auf Wunsch in einer Testumgebung.</li>
-                <li><strong>Wie lange dauert ein Pentest?</strong><br>Das hängt vom Ziel ab: Eine überschaubare Webanwendung ist in wenigen Testtagen geprüft, ein Portal mit vielen Rollen braucht länger. Einen verbindlichen Zeitplan mit Testzeitraum und Berichtstermin nennen wir Ihnen zusammen mit dem Angebot.</li>
-                <li><strong>Reicht nicht ein automatischer Schwachstellenscan?</strong><br>Ein Scan findet bekannte Lücken und veraltete Software. Er erkennt aber nicht, ob ein Nutzer fremde Daten sehen kann oder ob sich zwei harmlose Fehler zu einem Einbruch verketten lassen. Genau dafür gibt es den manuellen Test.</li>
+                <li><strong>Wie lange dauert ein Pentest?</strong><br>Das hängt vom Ziel ab: Eine überschaubare Webanwendung ist in wenigen Testtagen geprüft, ein Portal mit vielen Rollen braucht länger. Mit dem automatisierten Pentest Valkyre dauert ein Testlauf Stunden statt Tage. Einen verbindlichen Zeitplan mit Testzeitraum und Berichtstermin nennen wir Ihnen zusammen mit dem Angebot.</li>
+                <li><strong>Reicht nicht ein automatischer Schwachstellenscan?</strong><br>Ein Scan findet bekannte Lücken und veraltete Software. Er erkennt aber nicht, ob ein Nutzer fremde Daten sehen kann oder ob sich zwei harmlose Fehler zu einem Einbruch verketten lassen. Genau dafür gibt es den Pentest: manuell oder, bei Webanwendungen, automatisiert mit <a href="/automatisierter-pentest/">Valkyre</a>, das Schwachstellen nachweist statt nur Muster abzugleichen.</li>
+                <li><strong>Ist ein Pentest für KMU Pflicht?</strong><br>Eine allgemeine gesetzliche Pflicht gibt es nicht. Sie kann sich aber ergeben: Unternehmen unter <a href="/blog/nis2-richtlinie">NIS2</a> müssen die Wirksamkeit ihrer Sicherheitsmaßnahmen bewerten, Finanzunternehmen müssen nach DORA regelmäßig testen. Häufiger kommt die Anforderung aus Kundenverträgen, Ausschreibungen oder den Bedingungen der Cyberversicherung.</li>
+                <li><strong>Wie oft sollte ein KMU einen Pentest machen?</strong><br>Anlassbezogen: vor dem Go-live, nach größeren Änderungen und wenn ein Kunde einen aktuellen Nachweis verlangt. Für Webanwendungen, über die Kundendaten laufen, empfehlen wir mindestens einen Test pro Jahr. Dazwischen behält der Security-Check im Abo die Breite im Blick.</li>
                 <li><strong>Wer führt den Test durch?</strong><br>Ausschließlich qualifizierte Pentester mit viel Praxiserfahrung. Das Team hinter M2 Cybersec stellen wir auf der Seite <a href="/das-team/">Das Team</a> vor. Wir sind Teilnehmer der <a href="https://www.allianz-fuer-cybersicherheit.de" target="_blank" rel="noopener">Allianz für Cyber-Sicherheit</a> des BSI.</li>
             </ul>
         </section>
