@@ -168,6 +168,35 @@ body {
 
 .job-list strong { color: var(--primary-white); }
 
+.job-subtitle { font-size: 1.25rem; margin: 0 0 0.4rem; }
+
+/* Derzeit nicht verfügbar (z. B. freiwilliges Praktikum): Info bleibt sichtbar, aber ausgegraut */
+.is-unavailable,
+.job-list li.is-unavailable,
+.job-list li.is-unavailable strong { color: var(--text-muted); }
+.job-list li.is-unavailable::before { background: var(--secondary-gray); }
+
+.status-badge {
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0.1rem 0.65rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-pill);
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    vertical-align: 0.1em;
+    white-space: nowrap;
+}
+
+.job-facts .fact-note {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
 /* Hinweisbox (z. B. Labor statt Kundensysteme) */
 .job-note {
     border: 1px solid rgba(0, 252, 246, 0.25);
@@ -226,6 +255,8 @@ body {
 
 .faq-entry h3 { font-size: 1.12rem; margin-bottom: 0.5rem; }
 .faq-entry p { color: var(--secondary-light-gray); font-size: 0.98rem; line-height: 1.7; }
+.faq-entry p + p { margin-top: 0.6rem; }
+.faq-entry p.is-unavailable { color: var(--text-muted); }
 
 /* Bewerbungs-CTA */
 .apply-box {

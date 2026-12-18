@@ -60,9 +60,10 @@ M2 Cybersec sitzt in Köln und arbeitet deutschlandweit überwiegend remote; per
 
 ## Karriere
 
-- [Karriere & Praktikum](https://m2cybersec.de/karriere/): Offene Praktikumsstellen der M2 Cybersec UG aus Köln. Alle Praktika remote, ab sofort, als Pflichtpraktikum oder freiwilliges Praktikum bis 3 Monate, derzeit unvergütet. Bewerbung jederzeit per E-Mail an info@m2cybersec.de.
+- [Karriere & Praktikum](https://m2cybersec.de/karriere/): Offene Stellen der M2 Cybersec UG aus Köln. Alle Praktika remote, ab sofort, derzeit ausschließlich als Pflichtpraktikum (im Rahmen von Schule, Ausbildung oder Studium) und unvergütet; freiwillige Praktika (bis 3 Monate) sind derzeit nicht verfügbar. Außerdem Bachelor- und Masterarbeiten in Cybersecurity. Bewerbung jederzeit per E-Mail an info@m2cybersec.de.
 - [Praktikum Pentesting (m/w/d)](https://m2cybersec.de/karriere/praktikum-pentesting/): Laborübungen, Findings nach CVSS dokumentieren, je nach Praktikumslänge unter Anleitung Mitarbeit an echten Pentests für Kunden (im Rahmen der schriftlichen Freigabe des Kunden).
 - [Praktikum Social Media & Content Creation (m/w/d)](https://m2cybersec.de/karriere/praktikum-social-media-content-creation/): LinkedIn-Auftritt mitbetreuen, Redaktionsplan, Blogartikel, Grafiken und kurze Videos rund um IT-Sicherheit für KMU.
+- [Bachelor- oder Masterarbeit in Cybersecurity (m/w/d)](https://m2cybersec.de/karriere/abschlussarbeit-cybersecurity/): Abschlussarbeiten zu Pentests von Webanwendungen (Zuschnitt für KMU, Scanner-Vergleich, CVSS-Bewertung) und zu automatisierten, KI-gestützten Pentests (Abdeckung und Grenzen, Verifikation von Findings, Vergleich mit manuellen Tests); eigene Themen möglich. Remote, ab sofort, derzeit unvergütet; Betreuung von Unternehmensseite, Erstbetreuung und Bewertung durch die Hochschule.
 
 ## Rechtliches
 
